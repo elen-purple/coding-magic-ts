@@ -1,0 +1,5 @@
+import{a as e,i as t,n,t as r}from"./index-SRsouRoY.js";import{t as i}from"./Section-BLJKs2vk.js";import{t as a}from"./ResultText-BdpZNBph.js";import{t as o}from"./Input-CqE34fn5.js";var s=e(t(),1),c=n.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+`,l=r(),u=()=>{let[e,t]=(0,s.useState)(``),n=Math.round(Math.random()*19+1);return(0,s.useEffect)(()=>{n=Math.round(Math.random()*19+1)},[e]),(0,l.jsx)(i,{text:`Вгадай число, яке загадав комп’ютер (1-20)`,children:(0,l.jsxs)(c,{children:[(0,l.jsx)(o,{placeholder:`Введіть число`,number:e,setNumber:t,type:`btn`}),typeof e==`string`?(0,l.jsx)(l.Fragment,{}):n===e?(0,l.jsx)(a,{text:`Вітаю, ви вгадали число! ${n}`,isGreen:!0}):(0,l.jsx)(a,{text:`Ви програли, комп’ютер загадав - ${n}`,isGreen:!1})]})})};export{u as default};

@@ -1,4 +1,4 @@
-import{a as e,i as t,n,r,t as i}from"./index-SRsouRoY.js";import{t as a}from"./Section-BLJKs2vk.js";import{t as o}from"./ResultText-BdpZNBph.js";import{a as s,o as c,s as l}from"./fa-BMVuWTUY.js";var u=r(),d=n.button`
+import{a as e,i as t,n,r,t as i}from"./index-BMiw6Xh2.js";import{t as a}from"./Section-Z09ko941.js";import{t as o}from"./ResultText-C2KwhC2Q.js";import{a as s,o as c,s as l}from"./fa-DiMqNADY.js";var u=r(),d=n.button`
   width: 70px;
   height: 70px;
   border-radius: 12px;

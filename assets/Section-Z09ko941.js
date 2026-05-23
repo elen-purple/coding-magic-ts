@@ -1,4 +1,4 @@
-import{i as e,n as t,r as n,t as r}from"./index-SRsouRoY.js";e();var i=n(),a=t.section`
+import{i as e,n as t,r as n,t as r}from"./index-BMiw6Xh2.js";e();var i=n(),a=t.section`
   padding: 30px 0 30px;
   background-color: #f6ffea;
 `,o=t.div`

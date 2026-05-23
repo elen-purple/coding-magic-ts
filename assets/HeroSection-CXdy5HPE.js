@@ -1,0 +1,1 @@
+import{r as e,t}from"./index-BMiw6Xh2.js";import{t as n}from"./Section-Z09ko941.js";var r=e(),i=t(),a=()=>{let e=(0,r.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,i.jsx)(n,{text:`Популярні інетрактивні ігри`,isBig:!0,children:void 0}),e[0]=t):t=e[0],t};export{a as default};

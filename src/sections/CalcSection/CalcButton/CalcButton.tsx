@@ -9,7 +9,7 @@ interface CalcButtonProps {
 export const CalcButton = ({ callback, icon: Icon, type }: CalcButtonProps) => {
   return (
     <Button type={type} onClick={callback}>
-      <Icon fill="#2c2c2c" />
+      <Icon />
     </Button>
   );
 };
